@@ -261,7 +261,7 @@ def about():
     <section class="updates" aria-labelledby="updates-title">
       <h2 id="updates-title">A few recent highlights</h2>
       <dl><div><dt>2026</dt><dd>Became a <a href="awards.html">Columbia AI Ethics Fellow</a> as part of the fall cohort.</dd></div>
-      <div><dt>2026</dt><dd><a href="publications.html#care">CARE</a>, our work on robust concept directions, was accepted at NeurIPS.</dd></div>
+      <div><dt>2026</dt><dd><a href="{h(url(papers_by_id['care']['links'][0]['url']))}" target="_blank" rel="noopener">CARE</a>, our work on robust concept directions, was accepted at NeurIPS.</dd></div>
       <div><dt>2026</dt><dd><a href="https://arxiv.org/abs/2507.23220" target="_blank" rel="noopener">Model Directions, Not Words</a> was accepted to TACL and will be presented at EMNLP 2026 in Budapest.</dd></div>
       <div><dt>2026</dt><dd><a href="https://arxiv.org/abs/2602.21585" target="_blank" rel="noopener">Duel-Evolve</a>, our work on test-time scaling with LLM self-preferences, appeared at the ICLR Workshop on Recursive Self Improvement (RSI).</dd></div>
       <div><dt>2026</dt><dd>Our work on <a href="https://openreview.net/forum?id=KzH1cLVU1R" target="_blank" rel="noopener">concept representations under distribution shifts</a> appeared at the ICLR Workshop on Unifying Concept Representation Learning (UCRL).</dd></div></dl>
